@@ -39,11 +39,19 @@ launcher source). Questions and bug reports: use
 
 ## Install
 
+Requires nRF Connect for Desktop 5.2.0 or newer and an internet connection. The
+launcher installs and updates the app from this repository.
+
 1. Open nRF Connect for Desktop, then **Settings** > **App sources** >
    **Add source**.
-2. Enter
-   `https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/registry/source.json`.
-3. Click **Install** at RFPHY Test Mode in the app list, then **Open**.
+2. Enter this URL and click **Add**:
+
+    ```
+    https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/source.json
+    ```
+
+3. The source is listed as `eugene-rfphy-test-mode`. Find **RFPHY Test Mode** in
+   the app list and click **Install**, then **Open**.
 
 The launcher updates the app: an **Update** button appears when there is a new
 version, and **Install other version** and **Uninstall** are in the menu next to
