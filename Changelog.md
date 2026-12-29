@@ -23,7 +23,7 @@ This project does only document the changes that are relevant for the user.
 ### Added
 
 -   Install from the launcher: add the source
-    `https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/registry/source.json`
+    `https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/source.json`
     (Settings > App sources > Add source) and install RFPHY Test Mode from the
     app list. The launcher then updates it, and **Uninstall** is in the menu
     next to **Open**.
