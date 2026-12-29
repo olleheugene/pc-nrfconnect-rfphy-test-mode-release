@@ -1,0 +1,7 @@
+{
+    "name": "eugene-rfphy-test-mode",
+    "description": "RFPHY Test Mode of Eugene Yu",
+    "apps": [
+        "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/registry/pc-nrfconnect-rfphy-test-mode.json"
+    ]
+}
