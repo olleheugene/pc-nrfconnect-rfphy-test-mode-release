@@ -2,6 +2,23 @@
 
 This project does only document the changes that are relevant for the user.
 
+## 1.3.2 - 2026-12-30
+
+### Added
+
+-   Channel Mode tab: in the Low/Mid/High sweep the **L**, **M** and **H**
+    marks of the channel list can be dragged with the mouse to another
+    channel. The channel fields of the side panel follow.
+
+### Changed
+
+-   Channel Mode tab: the **Apply to** selector is removed. The channels are set
+    in the side panel only, the channel list shows them.
+-   In the Low/Mid/High sweep the timeout is now labelled **Time per channel**
+    (at least 100 ms) and shows the total time, so it is clear how long each
+    channel is tested before the next one. It is in the side panel, also on the
+    Channel Mode tab.
+
 ## 1.3.1 - 2026-12-21
 
 ### Added
