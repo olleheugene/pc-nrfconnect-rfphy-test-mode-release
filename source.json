@@ -1,5 +1,5 @@
 {
-    "name": "eugene-rfphy-test-mode",
+    "name": "rfphy-test-mode",
     "description": "RFPHY Test Mode - Bluetooth Direct Test Mode tool for Nordic nRF devices",
     "apps": [
         "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/registry/pc-nrfconnect-rfphy-test-mode.json"
