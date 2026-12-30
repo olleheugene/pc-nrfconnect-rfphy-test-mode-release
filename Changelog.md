@@ -2,6 +2,14 @@
 
 This project does only document the changes that are relevant for the user.
 
+## Unreleased
+
+### Changed
+
+-   The description of the app (launcher app list) no longer repeats the notice
+    that this is an unofficial tool. The notice stays in the README, the About
+    and Support tabs and the side panel.
+
 ## 1.3.1 - 2026-12-21
 
 ### Added
