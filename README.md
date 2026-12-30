@@ -52,7 +52,7 @@ launcher installs and updates the app from this repository.
     https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/source.json
     ```
 
-3. The source is listed as `eugene-rfphy-test-mode`. Find **RFPHY Test Mode** in
+3. The source is listed as `rfphy-test-mode`. Find **RFPHY Test Mode** in
    the app list and click **Install**, then **Open**.
 
 The launcher updates the app: an **Update** button appears when there is a new
