@@ -1,7 +1,7 @@
 {
     "name": "pc-nrfconnect-rfphy-test-mode",
     "displayName": "RFPHY Test Mode",
-    "description": "Custom Bluetooth Direct Test Mode tool for Nordic nRF devices. Unofficial, not made or supported by Nordic Semiconductor.",
+    "description": "Custom Bluetooth Direct Test Mode tool for Nordic nRF devices.",
     "iconUrl": "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/resources/icon.svg",
     "releaseNotesUrl": "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/main/Changelog.md",
     "latestVersion": "1.3.1",
