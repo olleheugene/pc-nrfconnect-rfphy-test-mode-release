@@ -8,8 +8,8 @@
     "versions": {
         "1.3.2": {
             "tarballUrl": "https://github.com/olleheugene/pc-nrfconnect-rfphy-test-mode-release/releases/download/v1.3.2/pc-nrfconnect-rfphy-test-mode-1.3.2.tgz",
-            "shasum": "daedb45f1e63151a888eaea1ed73271d5d9c4171",
-            "publishTimestamp": "2026-12-30T00:21:59.231Z",
+            "shasum": "74a2115f5a5775b48b48f4afc940a0e46751897d",
+            "publishTimestamp": "2026-12-30T01:40:25.960Z",
             "nrfutilModules": {
                 "device": [
                     "2.19.3"
