@@ -17,8 +17,10 @@ launcher source). Questions and bug reports: use
 
 -   **Transmitter** and **Receiver** tests with a chart per channel: Tx power
     for the transmitter, packet error rate (PER) with a limit for the receiver.
--   **Channel Mode**: a single channel, or a sweep over the Low / Mid / High
-    channels, with a list of the results.
+-   A single channel, or a sweep over the Low / Mid / High channels with a time
+    per channel. The **Channel Mode** tab shows the channels on the 2.4 GHz
+    band, where the L / M / H marks can be dragged to another channel, and
+    switches between link layer and physical channel numbers.
 -   1M, 2M and Coded (S8, S2) PHYs, bit patterns (PRBS9, 11110000, 10101010,
     constant carrier), packet length, Tx power (including Bluetooth 5.2 and the
     vendor fallback), continuous Tx and a run time or no timeout.
@@ -69,7 +71,8 @@ Without a launcher source you can install a package by hand: download
    The baud rate must be the one of the firmware.
 3. Choose **Transmitter** or **Receiver**, then set the **Radio** settings in
    the side panel: channel (single, or Low/Mid/High), PHY, bit pattern, packet
-   length, Tx power and the timeout (the test stops by itself after it).
+   length, Tx power and the timeout (the test stops by itself after it; in the
+   Low/Mid/High sweep it is the time per channel before the next channel).
 4. Press **Start**. The **Status** shows *Running*, then *Passed* or *Failed*
    (the PER of a receiver test is compared with the PER limit). **Stop** or
    **Cancel** ends a test.
