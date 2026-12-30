@@ -2,14 +2,6 @@
 
 This project does only document the changes that are relevant for the user.
 
-## Unreleased
-
-### Changed
-
--   The description of the app (launcher app list) no longer repeats the notice
-    that this is an unofficial tool. The notice stays in the README, the About
-    and Support tabs and the side panel.
-
 ## 1.3.1 - 2026-12-21
 
 ### Added
@@ -17,13 +9,6 @@ This project does only document the changes that are relevant for the user.
 -   Releases are published in the repository
     `olleheugene/pc-nrfconnect-rfphy-test-mode-release`, and the README
     describes what the app does and how to use it.
--   The notice that this is an unofficial tool is also in the About tab
-    (Documentation, with a link to GitHub). The description of the app now
-    says "Unofficial, not made or supported by Nordic Semiconductor".
--   A notice that this is a personal project and not an official tool of
-    Nordic Semiconductor, provided as is without warranty or support. It is
-    at the top of the README, in the Support tab, as a line at the bottom of
-    the side panel and in the description of the app.
 -   The `LICENSE` file (Nordic license) and its identifier in all source files.
 
 ## 1.3.0 - 2026-12-21
